@@ -1,6 +1,15 @@
+
 .venv/
+venv/
 __pycache__/
+*.py[cod]
 .ipynb_checkpoints/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Raw generated datasets
 duka_sales.csv
 agents.csv
 agent_transactions.csv
